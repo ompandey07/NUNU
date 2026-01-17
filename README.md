@@ -1,6 +1,6 @@
 # NUNU
 
-![NUNU Logo](Logo.jpg)
+![NUNU Logo](Logo.png)
 
 Nunu is a powerful AI assistant with **real-time screen access** capabilities. Built with Python and powered by Groq's AI models, Nunu offers both CLI and GUI interfaces for seamless interaction with AI while maintaining live visual context of your screen.
 
