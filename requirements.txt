@@ -1,0 +1,8 @@
+groq
+rich
+pyperclip
+Pillow
+python-dotenv
+customtkinter
+tkhtmlview
+markdown
